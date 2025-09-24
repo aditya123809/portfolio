@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Class 9 Social Science Quick Revision</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quick revision notes for Class 9 Social Science: History, Geography, Civics, and Economics.">
+    <style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #f0f8ff, #e6e6fa);
+        margin: 0;
+        padding: 20px;
+    }
+    h1 {
+        text-align: center;
+        color: #333;
+        margin-bottom: 30px;
+    }
+    .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+    .card {
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        padding: 20px;
+        width: 300px;
+        position: relative;
+        overflow: hidden;
+        transition: transform 0.2s, box-shadow 0.2s;
+        cursor: pointer;
+    }
+    .card:hover, .card:focus-within {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    .card::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 6px;
+        background: linear-gradient(90deg, #ff7e5f, #feb47b);
+    }
+    .card h2 {
+        margin-top: 10px;
+        margin-bottom: 12px;
+        font-size: 1.5em;
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        user-select: none;
+    }
+    .card h2 span.emoji {
+        margin-right: 8px;
+    }
+    .card ul {
+        padding-left: 20px;
+        line-height: 1.5;
+        margin: 0;
+        transition: max-height 0.3s ease;
+        overflow: hidden;
+        max-height: 1000px;
+    }
+    .card.collapsed ul {
+        max-height: 0;
+        padding: 0 20px;
+        margin: 0;
+    }
+    .card li {
+        margin-bottom: 8px;
+    }
+    .history { background: #fff4e6; }
+    .geography { background: #e6fff4; }
+    .civics { background: #e6eaff; }
+    .economics { background: #fce6ff; }
+    @media (max-width: 900px) {
+        .card { width: 100%; }
+    }
+    @media print {
+        body { background: white; }
+        .card { box-shadow: none; border: 1px solid #ccc; }
+        .card::after { background: none; }
+    }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📚 Class 9 Social Science: Quick Revision</h1>
+    </header>
+    <main>
+    <div class="container">
+        <section class="card history" tabindex="0">
+            <h2><span class="emoji">📜</span>History</h2>
+            <ul>
+                <li><strong>French Revolution (1789):</strong> Overthrow of French monarchy; burden of taxes on Third Estate led to revolt; rise of Napoleon as emperor.</li>
+                <li><strong>Russian Revolution (1917):</strong> Triggered by World War I and social unrest; included February and October uprisings; ended Tsarist rule and brought Bolsheviks (Lenin) to power.</li>
+                <li><strong>Nazism and Hitler:</strong> Germany’s Weimar Republic (post-WWI) faced crises; Hitler’s Nazi Party gained power by exploiting economic woes; racial ideology and Great Depression helped spread Nazism.</li>
+                <li><strong>Forest Society & Colonialism:</strong> British colonial laws (Forest Acts) restricted tribal use of forests; led to deforestation and tribal uprisings (e.g., Bastar Rebellion); forests provided livelihoods (fodder, timber).</li>
+                <li><strong>Pastoralists:</strong> Nomadic herders (e.g., Gujjars, Gaddis, Maasai) migrate for pasture. Colonial regimes confined many to reserves and imposed restrictions; e.g., Maasai lost ~60% of grazing land to European settlements.</li>
+            </ul>
+        </section>
+        <section class="card geography" tabindex="0">
+            <h2><span class="emoji">🌍</span>Geography</h2>
+            <ul>
+                <li><strong>Size & Location:</strong> India spans 8°4'–37°6' N latitude and 68°7'–97°25' E longitude; area ~3.287 million km² (7th largest). Neighbours: Pakistan, China, Nepal, Bhutan, Bangladesh, Myanmar; Sri Lanka and Maldives offshore.</li>
+                <li><strong>Physical Features:</strong> Himalayas in the north, Indo-Gangetic plains, Peninsular plateau (Deccan with Western/Eastern Ghats), coastal plains, and island territories. These shape India’s climate, rivers, and agriculture.</li>
+                <li><strong>Drainage:</strong> Two major systems: Himalayan rivers (Indus, Ganga, Brahmaputra — perennial, fed by snow & rain) and Peninsular rivers (Mahanadi, Godavari, Krishna, Kaveri flowing east; Narmada, Tapi west).</li>
+                <li><strong>Climate:</strong> Tropical monsoon climate: Southwest monsoon (June–Sept) brings 75–90% of rain; northeast retreating monsoon (Oct–Nov) brings rest. Four seasons (winter, summer, monsoon, post-monsoon). Rainfall: heavy on western Ghats/NE (&gt;400 cm), scant in NW deserts (&lt;60 cm).</li>
+                <li><strong>Vegetation & Wildlife:</strong> Vegetation varies: evergreen forests in Western Ghats/Andamans, deciduous in central India, thorn forests in arid NW, alpine in Himalayas. Rich wildlife: tigers, elephants, rhinos (in protected areas).</li>
+                <li><strong>Population:</strong> ~1.4 billion (2025), second highest globally. High density in Indo-Gangetic plains, lower in mountains. Young population with ongoing education and health improvements contributing to a demographic dividend.</li>
+            </ul>
+        </section>
+        <section class="card civics" tabindex="0">
+            <h2><span class="emoji">⚖️</span>Civics (Democratic Politics)</h2>
+            <ul>
+                <li><strong>Democracy Defined:</strong> "Rule by the people": Government formed by representatives chosen through free and fair elections. Universal adult franchise means all citizens 18+ vote.</li>
+                <li><strong>Key Features:</strong> Competitive multi-party elections, accountability of leaders, independent judiciary. Periodic elections give power to people to remove government.</li>
+                <li><strong>Constitutional Values:</strong> Indian Constitution enshrines justice, liberty, equality and fraternity as guiding principles. It guarantees Fundamental Rights (e.g. equality before law, freedom of speech, religion) and Directive Principles for welfare.</li>
+                <li><strong>Electoral Process:</strong> Election Commission conducts impartial elections. India uses parliamentary system: Prime Minister and Council of Ministers must have majority support in Parliament.</li>
+                <li><strong>Institutions:</strong> Federal structure: powers shared between Centre and States. Legislature (Parliament, State Assemblies), Executive (President, Governor; Prime Minister, Chief Ministers) and Judiciary (Supreme Court, High Courts) check and balance each other.</li>
+                <li><strong>Rights & Duties:</strong> Citizens’ rights (e.g. to vote, free speech, equality) protect them from tyranny. Citizens also have duties (e.g. obey law, pay taxes) to sustain democracy.</li>
+            </ul>
+        </section>
+        <section class="card economics" tabindex="0">
+            <h2><span class="emoji">💹</span>Economics</h2>
+            <ul>
+                <li><strong>Village Palampur:</strong> A typical Indian village where agriculture is main activity. Land is limited; farmers use irrigation and high-yield seeds to practice multiple cropping (e.g. rice, wheat). About one-third families are landless, others own small (&lt;2 ha) or larger farms. Non-farm work (dairy, transport, shops, artisans) employs ~25% of villagers.</li>
+                <li><strong>People as Resource:</strong> Population’s skills and health are assets. Investment in education, training and healthcare creates human capital. Literacy programs (like Sarva Shiksha Abhiyan, mid-day meals) and health initiatives improve workforce productivity.</li>
+                <li><strong>Poverty:</strong> Poverty means lacking basic needs (food, clothing, shelter). Measured by poverty line (incomes insufficient to meet calorie needs – ~2400 kcal rural, 2100 kcal urban). More vulnerable groups include Scheduled Castes, Scheduled Tribes, landless labour and urban poor.</li>
+                <li><strong>Food Security:</strong> Ensuring all people have reliable access to sufficient, nutritious food. Achieved via stable domestic production (Green Revolution), buffer stocks, and Public Distribution System (subsidized grain for poor).</li>
+            </ul>
+        </section>
+    </div>
+    </main>
+    <script>
+    // Collapsible cards for better mobile experience
+    document.querySelectorAll('.card h2').forEach(h2 => {
+        h2.addEventListener('click', function() {
+            const card = this.parentElement;
+            card.classList.toggle('collapsed');
+        });
+        h2.parentElement.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                this.classList.toggle('collapsed');
+            }
+        });
+    });
+    </script>
+</body>
+</html># Simple workflow for deploying static content to GitHub Pages
+
